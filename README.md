@@ -28,7 +28,7 @@ are in the app under Help, which needs a sign-in.
 
 ## What the assistant can do
 
-31 tools, every one annotated (`readOnlyHint` / `destructiveHint`):
+32 tools, every one annotated (`readOnlyHint` / `destructiveHint`):
 
 - **Maps:** `list_maps`, `create_map`, `get_map`, `show_map` (the map, interactive, right in the chat — ChatGPT and Claude), `rename_map`, `delete_map`, `set_map_settings`, `update_schema`, `list_templates`
 - **Nodes and links:** `add_node`, `update_node`, `delete_node`, `add_link`, `update_link`, `delete_link`, `get_context`
@@ -36,6 +36,7 @@ are in the app under Help, which needs a sign-in.
 - **Import / export:** `import_map` (Markdown, OPML, FreeMind, XMind, YAML, plain text), `export_map` (Markdown, OPML, XMindMark, FreeMind, JSON, HTML and more)
 - **Images:** `set_image`, `get_image`, `remove_image`
 - **Search:** `search_maps` (find topics across your maps by text and by field values)
+- **Change history:** `list_changes` (what changed in a map and whether the app or a connected assistant changed it, newest first)
 - **Scenarios and rules:** `compare_maps` (what changed between a map and a copy of it, or between two maps matched by a field you name), `validate_map` (check a map against the rules you set on it)
 - **Safety:** `undo`, `redo`
 - **Feedback:** `send_feedback`, `reply_feedback`
